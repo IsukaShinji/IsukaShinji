@@ -12,7 +12,6 @@
 | :--- | :--- | :--- |
 | [2026-fall-transfer-learning](https://github.com/IsukaShinji/2026-fall-transfer-learning) | 2026 秋《迁移学习》17 章课程笔记，以及期末 DANN 无监督域自适应复现与消融（MNIST → MNIST-M，自建程序化纹理背景） | PyTorch, DANN, CORAL, t-SNE |
 | [Pycharm-simple-python-project](https://github.com/IsukaShinji/Pycharm-simple-python-project) | 平时课程实验、数模脚本和算法作业合集（AI 引论、机器学习基础、深度学习导论、算法导论、23/25 国赛、2025 编程集训与 26 美赛 C 片段） | Python, PyTorch, scikit-learn, SciPy, Flask |
-| [ICS-project-2025.9--](https://github.com/IsukaShinji/ICS-project-2025.9--) | 计算机系统基础课程作业代码 | C++ |
 | 2026 MCM Problem C (Private) | 美赛 C 题团队项目，我主要参与第一问的反推投票模型与后期 LaTeX 排版；公开代码片段在 [26美赛C（片段）](https://github.com/IsukaShinji/Pycharm-simple-python-project/tree/main/26%E7%BE%8E%E8%B5%9BC%EF%BC%88%E7%89%87%E6%AE%B5%EF%BC%89) | MCMC, Random Forest, LaTeX |
 
 ## 接触过的工具
