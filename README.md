@@ -12,8 +12,7 @@
 | :--- | :--- |
 | [2026-fall-transfer-learning](https://github.com/IsukaShinji/2026-fall-transfer-learning) | 2026 秋《迁移学习》课程笔记，以及期末作业：在自建纹理的 MNIST-M 上复现 DANN 并做了几组消融实验 |
 | [Pycharm-simple-python-project](https://github.com/IsukaShinji/Pycharm-simple-python-project) | 平时课程实验、算法作业和数模脚本合集（AI 引论、机器学习基础、深度学习导论、算法导论、数模练习及 2025 编程集训等） |
-
-另外还有一个 2026 秋《智能信息检索导论》的课程仓库（校园网页抓取、FTS5/BM25 检索和带引用核验的问答），里面有课堂课件和校内数据，暂时设为私有。
+| [2026-fall-information-retrieval](https://github.com/IsukaShinji/2026-fall-information-retrieval) | 2026 秋《智能信息检索导论》作业与期末项目：校园网页抓取、FTS5/BM25 检索，以及带引用核验的 RAG 问答 |
 
 ## 常用工具
 
